@@ -1,0 +1,26 @@
+
+Gurobi 12.0.1 (win64) logging started Wed Mar 18 18:37:32 2026
+
+Set parameter LogFile to value "gurobi_log.txt"
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) i5-1035G7 CPU @ 1.20GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Optimize a model with 640 rows, 600 columns and 1490 nonzeros
+Model fingerprint: 0xb447774a
+Coefficient statistics:
+  Matrix range     [1e-02, 1e+00]
+  Objective range  [1e-01, 2e-01]
+  Bounds range     [1e+00, 1e+01]
+  RHS range        [1e-01, 1e+03]
+Presolve removed 630 rows and 448 columns
+Presolve time: 0.00s
+Presolved: 10 rows, 152 columns, 152 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    0.0000000e+00   3.740000e+01   0.000000e+00      0s
+      10    5.4853520e+01   0.000000e+00   0.000000e+00      0s
+
+Solved in 10 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  5.485351961e+01
